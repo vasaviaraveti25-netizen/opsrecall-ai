@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+groq
+supabase
+hindsight-client
+python-dotenv
